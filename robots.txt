@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aionwebdesign.co.uk/sitemap.xml
