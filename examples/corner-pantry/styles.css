@@ -78,6 +78,7 @@ h2 { font-size: 40px; font-weight: 700; }
 }
 .tab[aria-pressed="true"] { background: var(--pine); color: var(--white); }
 .menu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
+.menu-cat { grid-column: 1 / -1; margin: 28px 0 0; font-size: 20px; }
 .item { padding: 20px 0; border-bottom: 1px solid var(--line); min-width: 0; }
 .item-top { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
 .item-name { font-weight: 600; font-size: 19px; }
