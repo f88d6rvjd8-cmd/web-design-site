@@ -28,7 +28,14 @@ Live at https://aionwebdesign.co.uk
 |---|---|
 | `sitemap.xml` | The list of pages for Google and Bing. Add any new page here. |
 | `robots.txt` | Tells search engines they may read the site, and where the sitemap is. |
-| `CNAME` | Tells GitHub Pages to serve the site at aionwebdesign.co.uk. Don't delete it. |
+| `_headers` | Security settings Cloudflare sends with every page (HTTPS only, no embedding in other sites, which files may load). |
+| `CNAME` | Left over from GitHub Pages hosting. Not used any more, but harmless. |
+
+## Hosting
+
+The site is hosted on Cloudflare Pages (project `aion-web-design`). Every change saved to the `main` branch here goes live automatically within a minute or two. The domain's DNS (including the Zoho email records) is managed in Cloudflare, not Namecheap.
+
+Cloudflare serves clean addresses, so `pricing.html` opens as `/pricing`. The canonical links and sitemap use the clean addresses.
 
 ## Making changes
 
