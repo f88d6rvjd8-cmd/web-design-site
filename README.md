@@ -1,6 +1,7 @@
 # Aion Web Design
 
 The website for Aion Web Design, a small web design business in Wrexham, North Wales.
+Live at https://aionwebdesign.co.uk
 
 ## Pages
 
@@ -8,23 +9,34 @@ The website for Aion Web Design, a small web design business in Wrexham, North W
 |---|---|
 | `index.html` | Homepage |
 | `services.html` | Services |
-| `pricing.html` | Pricing |
+| `cafe-restaurant-websites.html` | Websites for cafés, restaurants and pubs |
+| `pricing.html` | Prices and pricing questions |
 | `work.html` | Example work |
-| `about.html` | About me |
+| `about.html` | About Ben |
 | `contact.html` | Contact details |
+| `terms.html` | How we work with clients |
 | `privacy.html` | Privacy notice |
-| `404.html` | Shown when a page can't be found |
+| `404.html` | Shown when a page can't be found (hidden from search engines) |
 | `styles.css` | Colours, fonts and layout for every page |
-| `examples/corner-pantry/` | The practice café website |
+| `favicon.svg` | The small logo shown in browser tabs |
+| `og-image.png` | The picture shown when someone shares a link to the site |
+| `examples/corner-pantry/` | The practice café website (hidden from search engines) |
 
-## Before going live
+## Files for search engines and hosting
 
-Search the files for `todo` or `[` to find every placeholder that needs your real details:
-email, phone, first name, Facebook link, payment terms and the privacy notice date.
-
-The prices on `pricing.html` and the text on `about.html` are drafts. Check them and put them in your own words.
+| File | What it does |
+|---|---|
+| `sitemap.xml` | The list of pages for Google and Bing. Add any new page here. |
+| `robots.txt` | Tells search engines they may read the site, and where the sitemap is. |
+| `CNAME` | Tells GitHub Pages to serve the site at aionwebdesign.co.uk. Don't delete it. |
 
 ## Making changes
 
-- Words: edit the page's `.html` file. The header and footer appear on every page, so a change there needs making in each file.
-- Colours and fonts: change the values at the top of `styles.css`.
+- **Words:** edit the page's `.html` file. The header and footer appear on every page, so a change there needs making in each file.
+- **Colours and fonts:** change the values at the top of `styles.css`.
+- **Café menu:** the dishes and prices are in `examples/corner-pantry/script.js`, with a copy in `examples/corner-pantry/index.html` that shows if JavaScript is switched off. Change both.
+- **New page:** copy an existing page, change its title, description and canonical link, add it to the footer links on every page, and add it to `sitemap.xml`.
+
+## Search Console
+
+The domain is verified in Google Search Console using a TXT record in Namecheap that starts with `google-site-verification=`. Don't delete that record.
