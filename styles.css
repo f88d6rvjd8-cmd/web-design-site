@@ -197,3 +197,9 @@ details p { margin: 12px 0 0; color: var(--muted); }
   .site-nav { gap: 0 16px; }
   .phone { display: none; }
 }
+
+/* Hospitality care plan */
+.hosp-plan .hosp-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; align-items: start; }
+.hosp-plan .price { margin-bottom: 4px; }
+.hosp-plan .button { margin-top: 16px; }
+@media (max-width: 640px) { .hosp-plan .hosp-grid { grid-template-columns: 1fr; gap: 12px; } }
