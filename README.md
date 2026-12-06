@@ -30,7 +30,8 @@ Live at https://aionwebdesign.co.uk
 | File | What it does |
 |---|---|
 | `sitemap.xml` | The list of pages for Google and Bing. Add any new page here. |
-| `robots.txt` | Tells search engines they may read the site, and where the sitemap is. |
+| `robots.txt` | Tells search engines and AI assistants (ChatGPT, Gemini, Claude, Perplexity and others) they may read the site, and where the sitemap is. |
+| `llms.txt` | A plain-text summary of the business and its pages for AI assistants. |
 | `_headers` | Security settings Cloudflare sends with every page (HTTPS only, no embedding in other sites, which files may load). |
 | `CNAME` | Left over from GitHub Pages hosting. Not used any more, but harmless. |
 

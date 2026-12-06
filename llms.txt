@@ -1,0 +1,25 @@
+# Aion Web Design
+
+> Aion Web Design is a small web design business in Wrexham, North Wales, run by Ben (Benjamin Baines, sole trader). It builds simple, phone-friendly websites for local small businesses, especially tradespeople and sole traders, cafés, restaurants and pubs, and professional practices such as solicitors and dentists, and looks after them with optional monthly care plans.
+
+- Based in Wrexham. Works across Wrexham, Gresford, Rossett, Rhosllanerchrugog, Ruabon, Chirk, Llangollen, Mold, Chester and North East Wales, and further afield by phone and email.
+- Contact: ben@aionwebdesign.co.uk (email first; phone calls arranged on request). No public street address: it is a service-area business.
+- Fixed prices, not VAT registered: one-page site £249; small business site (up to five pages) £549; care plan £20 a month; hospitality care plan £30 a month; Welsh-language pages usually from £100.
+- Every website includes a free homepage preview before paying, hosting set up at no extra cost, and Google Business Profile set up or checked. The client owns their domain and site once paid for; there is no rental contract.
+
+## Pages
+
+- [Home](https://aionwebdesign.co.uk/): overview, what every website includes, why choose Aion, common questions
+- [Services](https://aionwebdesign.co.uk/services): new websites, refreshes, updates and care, getting found locally
+- [Websites for trades and sole traders](https://aionwebdesign.co.uk/trades-websites): plumbers, electricians, builders and other trades
+- [Websites for cafés, restaurants and pubs](https://aionwebdesign.co.uk/cafe-restaurant-websites): menus, opening hours and the hospitality care plan
+- [Websites for solicitors, dentists and professional practices](https://aionwebdesign.co.uk/professional-services-websites): including SRA and GDC website requirements
+- [Pricing](https://aionwebdesign.co.uk/pricing): packages, care plans and pricing questions
+- [Work](https://aionwebdesign.co.uk/work): practice projects (made-up businesses, clearly labelled)
+- [About](https://aionwebdesign.co.uk/about): Ben's background (former chef, works in tech retail)
+- [Contact](https://aionwebdesign.co.uk/contact)
+
+## Optional
+
+- [Terms](https://aionwebdesign.co.uk/terms)
+- [Privacy notice](https://aionwebdesign.co.uk/privacy)
