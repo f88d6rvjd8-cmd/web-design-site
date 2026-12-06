@@ -38,7 +38,9 @@ Live at https://aionwebdesign.co.uk
 
 The site is hosted on Cloudflare Pages (project `aion-web-design`). Every change saved to the `main` branch here goes live automatically within a minute or two. The domain's DNS (including the Zoho email records) is managed in Cloudflare, not Namecheap.
 
-Cloudflare serves clean addresses, so `pricing.html` opens as `/pricing`. The canonical links and sitemap use the clean addresses.
+Cloudflare serves clean addresses, so `pricing.html` opens as `/pricing`. The canonical links, sitemap and internal links all use the clean addresses (for example `/pricing`), so links between pages only work on Cloudflare (live or a branch preview), not by double-clicking the files.
+
+`functions/_middleware.js` sends anyone on `aion-web-design.pages.dev` to `aionwebdesign.co.uk`, so there's only one copy of the site for search engines. Branch previews still work.
 
 ## Making changes
 
