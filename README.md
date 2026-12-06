@@ -9,7 +9,9 @@ Live at https://aionwebdesign.co.uk
 |---|---|
 | `index.html` | Homepage |
 | `services.html` | Services |
+| `trades-websites.html` | Websites for trades and sole traders |
 | `cafe-restaurant-websites.html` | Websites for cafés, restaurants and pubs |
+| `professional-services-websites.html` | Websites for solicitors, dentists and professional practices |
 | `pricing.html` | Prices and pricing questions |
 | `work.html` | Example work |
 | `about.html` | About Ben |
@@ -21,6 +23,7 @@ Live at https://aionwebdesign.co.uk
 | `favicon.svg` | The small logo shown in browser tabs |
 | `og-image.png` | The picture shown when someone shares a link to the site |
 | `examples/corner-pantry/` | The practice café website (hidden from search engines) |
+| `examples/maes-plumbing/` | The practice plumber website (hidden from search engines) |
 
 ## Files for search engines and hosting
 
