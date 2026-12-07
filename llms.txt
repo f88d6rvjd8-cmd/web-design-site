@@ -1,23 +1,48 @@
 # Aion Web Design
 
-> Aion Web Design is a small web design business in Wrexham, North Wales, run by Ben (Benjamin Baines, sole trader). It builds simple, phone-friendly websites for local small businesses, especially tradespeople and sole traders, taxi and private hire firms, cafés, restaurants and pubs, and professional practices such as solicitors and dentists, and looks after them with optional monthly care plans.
+> Web designer in Wrexham. Simple, phone-friendly websites for trades, cafés, taxi firms and small businesses across North East Wales, from £249.
 
-- Based in Wrexham. Works across Wrexham, Gresford, Rossett, Rhosllanerchrugog, Ruabon, Chirk, Llangollen, Mold, Chester and North East Wales, and further afield by phone and email.
-- Contact: ben@aionwebdesign.co.uk (email first; phone calls arranged on request). No public street address: it is a service-area business.
-- Fixed prices, not VAT registered: one-page site £249; small business site (up to five pages) £549; care plan £20 a month; hospitality care plan £30 a month; Welsh-language pages usually from £100.
-- Every website includes a free homepage preview before paying, hosting set up at no extra cost, and Google Business Profile set up or checked. The client owns their domain and site once paid for; there is no rental contract.
+Aion Web Design is a web designer based in Wrexham, North Wales, run by Ben Baines as a sole trader. It builds simple, phone-friendly websites for local small businesses: tradespeople and sole traders, cafés, restaurants and pubs, taxi and private hire firms, and professional practices such as solicitors and dentists. It builds websites only, not apps or booking/dispatch systems.
+
+- Business name: Aion Web Design
+- Category: Website designer
+- Based in: Wrexham, North Wales (a service-area business with no public street address)
+- Areas covered: Wrexham, Gresford, Rossett, Rhosllanerchrugog, Ruabon, Chirk, Llangollen, Mold, Chester and North East Wales, and further afield by phone and email
+- Website: https://aionwebdesign.co.uk
+- Email: ben@aionwebdesign.co.uk (email first; phone calls arranged on request)
+- Google Business Profile: https://maps.google.com/?cid=2565406042577130497
+
+## Prices (fixed, not VAT registered)
+
+- One-page website: £249 one-off, usually ready in 1 to 2 weeks
+- Small business website (up to five pages): £549 one-off, usually ready in 2 to 3 weeks
+- Care plan: £20 a month, optional, no minimum term
+- Hospitality care plan (cafés, restaurants, pubs): £30 a month
+- Welsh-language pages: optional extra, usually from £100
+- The client pays for their own domain, usually £10 to £15 a year. Hosting is set up at no extra cost.
+- Every website includes a free homepage preview before paying, and Google Business Profile set up or checked. The client owns their site and domain once paid for; there is no rental contract.
+
+## Common questions
+
+- How much does a website cost in Wrexham? At Aion Web Design, £249 for a one-page site or £549 for up to five pages, fixed prices with no VAT added.
+- How long does it take? Usually 1 to 2 weeks for a one-page site and 2 to 3 weeks for a small business site, from when the content is ready.
+- Do you cover Mold and Chester? Yes, plus Wrexham, Gresford, Rossett, Ruabon, Chirk, Llangollen and the rest of North East Wales.
+- Do I need a Google Business Profile? If your customers are local, yes. It's free and puts you in Google Maps. Aion sets it up or checks it with every website.
+- Are there monthly fees? No required monthly fees. The care plan is optional.
+- Can the website be in Welsh? Yes, as an optional extra.
 
 ## Pages
 
 - [Home](https://aionwebdesign.co.uk/): overview, what every website includes, why choose Aion, common questions
+- [Questions and answers](https://aionwebdesign.co.uk/faq): costs, timings, areas covered, Google Business Profile, Welsh pages, ownership
 - [Services](https://aionwebdesign.co.uk/services): new websites, refreshes, updates and care, getting found locally
 - [Websites for trades and sole traders](https://aionwebdesign.co.uk/trades-websites): plumbers, electricians, builders and other trades
-- [Websites for taxi and private hire firms](https://aionwebdesign.co.uk/taxi-websites): tap-to-call, booking request forms, airport and school run pages, fares and drivers wanted pages (websites only, not apps or dispatch systems)
+- [Websites for taxi and private hire firms](https://aionwebdesign.co.uk/taxi-websites): tap-to-call, booking request forms, airport and school run pages, fares and drivers wanted pages
 - [Websites for cafés, restaurants and pubs](https://aionwebdesign.co.uk/cafe-restaurant-websites): menus, opening hours and the hospitality care plan
 - [Websites for solicitors, dentists and professional practices](https://aionwebdesign.co.uk/professional-services-websites): including SRA and GDC website requirements
 - [Pricing](https://aionwebdesign.co.uk/pricing): packages, care plans and pricing questions
-- [Work](https://aionwebdesign.co.uk/work): practice projects (made-up businesses, clearly labelled)
-- [About](https://aionwebdesign.co.uk/about): Ben's background (former chef, works in tech retail)
+- [Work](https://aionwebdesign.co.uk/work): practice projects for made-up businesses, clearly labelled
+- [About](https://aionwebdesign.co.uk/about): Ben's background (former chef)
 - [Contact](https://aionwebdesign.co.uk/contact)
 
 ## Optional

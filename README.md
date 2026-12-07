@@ -13,6 +13,7 @@ Live at https://aionwebdesign.co.uk
 | `taxi-websites.html` | Websites for taxi and private hire firms |
 | `cafe-restaurant-websites.html` | Websites for cafés, restaurants and pubs |
 | `professional-services-websites.html` | Websites for solicitors, dentists and professional practices |
+| `faq.html` | Questions and answers (costs, timings, areas, Google Business Profile) |
 | `pricing.html` | Prices and pricing questions |
 | `work.html` | Example work |
 | `about.html` | About Ben |
