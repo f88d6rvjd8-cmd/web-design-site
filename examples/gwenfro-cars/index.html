@@ -6,9 +6,10 @@
   <meta name="robots" content="noindex">
   <title>Gwenfro Cars, Wrexham</title>
   <meta name="description" content="A practice website for a made-up taxi and private hire firm in Wrexham.">
+  <meta name="theme-color" content="#0C0D10">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=Space+Mono:wght@700&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -16,119 +17,128 @@
   <div class="demo-note">Practice website for a made-up business, built by <a href="/taxi-websites">Aion Web Design</a>. The phone number and email are not real, and the booking form doesn't send anything.</div>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">G</span> Gwenfro <span>Cars</span></a>
-      <a class="call-pill" href="tel:+441632960719">Call 01632 960 719</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="brand-g" aria-hidden="true">G</span>Gwenfro<b>Cars</b></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#journeys">Journeys</a>
+        <a href="#fares">Fares</a>
+        <a href="#drivers">Drivers wanted</a>
+      </nav>
+      <a class="head-call" href="tel:+441632960719"><span>24 hours</span>01632 960 719</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Taxis and private hire · Wrexham · Open 24 hours</p>
-          <h1>Local taxis, airport runs and school transport you can count on.</h1>
-          <p class="lead">Around town, to the station or to the airport, day or night. Fixed prices on airport runs, licensed local drivers and an 8-seater and a wheelchair accessible car when you need them.</p>
-          <div class="button-row">
-            <a class="button" href="tel:+441632960719">Call 01632 960 719</a>
-            <a class="button ghost" href="#book">Request a booking</a>
-          </div>
-          <ul class="trust-row">
-            <li>Licensed firm and drivers</li>
-            <li>Card or cash</li>
-            <li>Wheelchair accessible car</li>
-            <li>4.8 stars from 200+ reviews</li>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span> Cars available now · Wrexham</p>
+          <h1>Your ride,<br><em>right on time.</em></h1>
+          <p class="lead">Local taxis, airport runs and school transport across Wrexham, day or night. Licensed local drivers, fixed prices on airport runs, an 8-seater and a wheelchair accessible car.</p>
+          <a class="big-call" href="tel:+441632960719">
+            <span class="big-call-label">Tap to call</span>
+            <span class="big-call-number">01632 960 719</span>
+          </a>
+          <ul class="facts">
+            <li><strong>24/7</strong><span>Open all hours</span></li>
+            <li><strong>4.8★</strong><span>200+ reviews</span></li>
+            <li><strong>8</strong><span>Seat minibus</span></li>
           </ul>
         </div>
-        <form class="book-card" id="book" aria-labelledby="book-title" novalidate>
-          <h2 id="book-title">Request a booking</h2>
-          <p class="small-note">Send us your journey and we'll text you to confirm. For a car right now, please call.</p>
-          <label>Pickup<input name="pickup" autocomplete="street-address" placeholder="e.g. Wrexham General station" required></label>
-          <label>Drop-off<input name="dropoff" placeholder="e.g. Manchester Airport, Terminal 2" required></label>
-          <div class="row">
-            <label>Date<input type="date" name="date" required></label>
-            <label>Time<input type="time" name="time" required></label>
+
+        <form class="book" id="book" aria-labelledby="book-title" novalidate>
+          <div class="book-head">
+            <h2 id="book-title">Book ahead</h2>
+            <p>Send your journey and we'll text to confirm. For a car right now, call us.</p>
+          </div>
+          <div class="route">
+            <label><span>From</span><input name="pickup" autocomplete="street-address" placeholder="Pickup, e.g. Wrexham General station" required></label>
+            <label><span>To</span><input name="dropoff" placeholder="Drop-off, e.g. Manchester Airport T2" required></label>
           </div>
           <div class="row">
-            <label>Passengers<select name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 to 8 (minibus)</option></select></label>
-            <label>Suitcases<select name="cases"><option>None</option><option>1 or 2</option><option>3 or 4</option><option>5 or more</option></select></label>
+            <label><span>Date</span><input type="date" name="date" required></label>
+            <label><span>Time</span><input type="time" name="time" required></label>
           </div>
-          <label>Your name<input name="name" autocomplete="name" required></label>
-          <label>Mobile number<input type="tel" name="phone" autocomplete="tel" required></label>
-          <button type="submit" class="button full">Send booking request</button>
+          <div class="row">
+            <label><span>Passengers</span><select name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 to 8 (minibus)</option></select></label>
+            <label><span>Suitcases</span><select name="cases"><option>None</option><option>1 or 2</option><option>3 or 4</option><option>5 or more</option></select></label>
+          </div>
+          <div class="row">
+            <label><span>Your name</span><input name="name" autocomplete="name" required></label>
+            <label><span>Mobile</span><input type="tel" name="phone" autocomplete="tel" required></label>
+          </div>
+          <button type="submit" class="send">Send booking request →</button>
           <p class="form-result" role="status" aria-live="polite"></p>
         </form>
       </div>
+      <div class="road" aria-hidden="true"></div>
     </section>
 
-    <section class="section" id="services">
-      <div class="container">
-        <h2>Where we can take you</h2>
-        <div class="grid">
-          <article class="card"><h3>Local journeys</h3><p>Shopping, appointments, nights out and getting home safely, across Wrexham town and the villages.</p></article>
-          <article class="card"><h3>Airport transfers</h3><p>Manchester, Liverpool and Birmingham airports at a fixed price agreed when you book. We track your flight and wait if it's late.</p></article>
-          <article class="card"><h3>Station and hospital</h3><p>Wrexham General, Chester and Crewe stations, and hospital appointments with help to the door if you need it.</p></article>
-          <article class="card"><h3>School and contract runs</h3><p>Regular runs for schools, care homes and local businesses, with the same drivers wherever we can.</p></article>
-          <article class="card"><h3>8-seater minibus</h3><p>Groups, golf trips, weddings and big airport runs with plenty of room for luggage.</p></article>
-          <article class="card"><h3>Wheelchair accessible</h3><p>A ramp-access car for wheelchair users. Tell us when you book so we can send the right vehicle.</p></article>
-        </div>
+    <section class="section" id="journeys">
+      <div class="wrap">
+        <h2 class="title">Where we'll take you</h2>
+        <ol class="journeys">
+          <li><span class="num">01</span><h3>Local journeys</h3><p>Shopping, appointments, nights out and getting home safely, across Wrexham town and the villages.</p></li>
+          <li><span class="num">02</span><h3>Airport transfers</h3><p>Manchester, Liverpool and Birmingham at a fixed price agreed when you book. We check your flight and wait if it's late.</p></li>
+          <li><span class="num">03</span><h3>Station and hospital</h3><p>Wrexham General, Chester and Crewe stations, and hospital appointments with help to the door if you need it.</p></li>
+          <li><span class="num">04</span><h3>School and contract runs</h3><p>Regular runs for schools, care homes and local businesses, with the same drivers wherever we can.</p></li>
+          <li><span class="num">05</span><h3>8-seater minibus</h3><p>Groups, golf trips, weddings and big airport runs with room for everyone's luggage.</p></li>
+          <li><span class="num">06</span><h3>Wheelchair accessible</h3><p>A ramp-access car for wheelchair users. Tell us when you book and we'll send the right vehicle.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section alt" id="fares">
-      <div class="container split">
+    <section class="section board-section" id="fares">
+      <div class="wrap fares-grid">
         <div>
-          <h2>Popular fixed prices</h2>
-          <p class="muted">Example prices for this practice site. A real firm sets its own prices, and they're agreed when you book.</p>
-          <table class="fares">
-            <thead><tr><th scope="col">From Wrexham to</th><th scope="col">1 to 4 people</th><th scope="col">5 to 8 people</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Manchester Airport</th><td>£70</td><td>£95</td></tr>
-              <tr><th scope="row">Liverpool Airport</th><td>£65</td><td>£90</td></tr>
-              <tr><th scope="row">Birmingham Airport</th><td>£120</td><td>£160</td></tr>
-              <tr><th scope="row">Chester station</th><td>£28</td><td>£40</td></tr>
-            </tbody>
-          </table>
+          <h2 class="title">Fixed prices</h2>
+          <p class="muted">Example prices for this practice site. A real firm sets its own, and they're agreed when you book.</p>
+          <div class="board" role="table" aria-label="Fixed prices from Wrexham">
+            <div class="board-row board-head" role="row"><span role="columnheader">From Wrexham to</span><span role="columnheader">1–4</span><span role="columnheader">5–8</span></div>
+            <div class="board-row" role="row"><span role="cell">Manchester Airport</span><span role="cell">£70</span><span role="cell">£95</span></div>
+            <div class="board-row" role="row"><span role="cell">Liverpool Airport</span><span role="cell">£65</span><span role="cell">£90</span></div>
+            <div class="board-row" role="row"><span role="cell">Birmingham Airport</span><span role="cell">£120</span><span role="cell">£160</span></div>
+            <div class="board-row" role="row"><span role="cell">Chester station</span><span role="cell">£28</span><span role="cell">£40</span></div>
+          </div>
         </div>
-        <div class="card checks">
+        <div class="fare-notes">
           <h3>Fares around town</h3>
-          <ul>
-            <li><strong>Hackney carriages</strong> (taxis from a rank or flagged down) charge the council's set fares. On a real site, the current table of fares goes here.</li>
-            <li><strong>Pre-booked cars</strong> are quoted when you book, so you know the price before you travel.</li>
-            <li><strong>Payment:</strong> card, contactless or cash</li>
-          </ul>
+          <p><strong>Hackney carriages</strong>, the taxis from a rank or flagged down, charge the council's set fares. On a real site, the current table of fares goes here.</p>
+          <p><strong>Pre-booked cars</strong> are quoted when you book, so you know the price before you travel.</p>
+          <p><strong>Pay how you like:</strong> card, contactless or cash.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="reviews">
-      <div class="container">
-        <h2>What passengers say</h2>
-        <div class="grid">
-          <blockquote class="review"><p>"Picked us up at 4am for Manchester, bang on time and a really comfortable car."</p><cite>Example review, Gresford</cite></blockquote>
-          <blockquote class="review"><p>"They take my mum to her hospital appointments and always help her to the door."</p><cite>Example review, Wrexham</cite></blockquote>
-          <blockquote class="review"><p>"Booked the minibus for a stag do. Friendly driver and a fair price."</p><cite>Example review, Rossett</cite></blockquote>
+      <div class="wrap">
+        <h2 class="title">Passengers say</h2>
+        <div class="quotes">
+          <blockquote><p>Picked us up at 4am for Manchester, bang on time and a really comfortable car.</p><cite>Example review · Gresford</cite></blockquote>
+          <blockquote><p>They take my mum to her hospital appointments and always help her to the door.</p><cite>Example review · Wrexham</cite></blockquote>
+          <blockquote><p>Booked the minibus for a stag do. Friendly driver and a fair price.</p><cite>Example review · Rossett</cite></blockquote>
         </div>
         <p class="muted small">Sample reviews for this practice site. A real site shows real reviews and links to your Google reviews.</p>
       </div>
     </section>
 
-    <section class="section alt" id="drivers">
-      <div class="container split">
+    <section class="section drivers" id="drivers">
+      <div class="wrap drivers-grid">
         <div>
-          <h2>Drivers wanted</h2>
+          <p class="kicker">Join the team</p>
+          <h2 class="title">Drivers wanted</h2>
           <p>We're busy and we're growing. If you're a friendly, reliable driver, we'd like to hear from you.</p>
-          <ul class="ticks">
+          <ul class="dash-list">
             <li>Day, evening and weekend shifts to fit around you</li>
             <li>Steady airport, school and account work</li>
             <li>Cars available, or bring your own licensed vehicle</li>
           </ul>
           <p class="muted">Not licensed yet? Drivers need a licence from the council. On a real site, this links to the council's own licensing pages.</p>
-          <a class="button ghost dark" href="mailto:drivers@gwenfrocars.example">Email us about driving</a>
+          <a class="outline-btn" href="mailto:drivers@gwenfrocars.example">Email us about driving</a>
         </div>
-        <div class="card checks">
+        <div>
           <h3>Areas we cover</h3>
-          <ul class="area-list">
+          <ul class="areas">
             <li>Wrexham</li><li>Gresford</li><li>Rossett</li><li>Marford</li><li>Rhos</li><li>Ruabon</li><li>Chirk</li><li>Llangollen</li><li>Mold</li><li>Holt</li><li>Coedpoeth</li><li>Brymbo</li>
           </ul>
         </div>
@@ -137,12 +147,12 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p><strong>Gwenfro Cars</strong> · Taxis and private hire across Wrexham and North East Wales</p>
-      <p class="small">This is a made-up business. Website by <a href="/">Aion Web Design</a>.</p>
+    <div class="wrap footer-inner">
+      <span class="brand small-brand"><span class="brand-g" aria-hidden="true">G</span>Gwenfro<b>Cars</b></span>
+      <span>Taxis and private hire across Wrexham and North East Wales. This is a made-up business. Website by <a href="/">Aion Web Design</a>.</span>
     </div>
   </footer>
 
-  <a class="sticky-call" href="tel:+441632960719">Call now</a>
+  <a class="sticky-call" href="tel:+441632960719">Call 01632 960 719</a>
 </body>
 </html>

@@ -8,86 +8,121 @@
   <meta name="description" content="A practice website for a made-up plumbing and heating business in Wrexham.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="demo-note">Practice website for a made-up business, built by <a href="/trades-websites">Aion Web Design</a>. The phone number and email are not real.</div>
 
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>Gas Safe registered · Fully insured · Mon to Fri 8am to 6pm</span>
+      <span>Boiler broken down? Same-day call-outs when we can</span>
+    </div>
+  </div>
+
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">M</span> Maes <span>Plumbing &amp; Heating</span></a>
-      <a class="call-pill" href="tel:+441632960456">Call 01632 960 456</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h10v8h8V8h10v24H24v-8h-8v8H6z" fill="#C2622D"/><circle cx="20" cy="20" r="3" fill="#F3EFE7"/></svg>
+        <span class="brand-text"><strong>Maes</strong> Plumbing &amp; Heating</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Recent jobs</a>
+        <a href="#areas">Areas</a>
+        <a href="#quote">Free quote</a>
+      </nav>
+      <a class="call-box" href="tel:+441632960456">Call 01632 960 456</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Plumber and heating engineer · Wrexham and surrounding areas</p>
-        <h1>Boilers, leaks and bathrooms sorted by a local plumber you can trust.</h1>
-        <p class="lead">Boiler servicing, repairs and installs, leaks and blockages, and full bathroom fits across Wrexham, Gresford, Rossett and Mold. Fair prices, tidy work and a clear quote before we start.</p>
-        <div class="button-row">
-          <a class="button" href="tel:+441632960456">Call 01632 960 456</a>
-          <a class="button ghost" href="#quote">Get a free quote</a>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="label">Plumber &amp; heating engineer · Wrexham</p>
+          <h1>Boilers, leaks and bathrooms, sorted properly.</h1>
+          <p class="lead">Boiler servicing, repairs and installs, leaks and blockages, and full bathroom fits across Wrexham, Gresford, Rossett and Mold. Fair prices, tidy work and a clear quote before we start.</p>
+          <div class="actions">
+            <a class="btn btn-copper" href="tel:+441632960456">Call 01632 960 456</a>
+            <a class="btn btn-line" href="#quote">Get a free quote</a>
+          </div>
         </div>
-        <ul class="trust-row">
-          <li>Gas Safe registered</li>
-          <li>Fully insured</li>
-          <li>15 years' experience</li>
-          <li>4.9 stars from 60+ reviews</li>
-        </ul>
+        <aside class="ticket" aria-label="At a glance">
+          <div class="ticket-head">At a glance</div>
+          <dl>
+            <div><dt>Gas Safe</dt><dd>Registered engineer</dd></div>
+            <div><dt>Experience</dt><dd>15 years in the trade</dd></div>
+            <div><dt>Reviews</dt><dd>4.9 from 60+ customers</dd></div>
+            <div><dt>Insurance</dt><dd>Public liability cover</dd></div>
+            <div><dt>Quotes</dt><dd>Free and in writing</dd></div>
+          </dl>
+        </aside>
       </div>
     </section>
 
     <section class="section" id="services">
-      <div class="container">
-        <h2>What we do</h2>
-        <div class="grid">
-          <article class="card"><h3>Boiler service and repair</h3><p>Annual services, breakdowns and fault finding on most makes. Landlord gas safety certificates too.</p></article>
-          <article class="card"><h3>New boilers</h3><p>Combi swaps and system upgrades with a written quote and manufacturer's warranty.</p></article>
-          <article class="card"><h3>Leaks and blockages</h3><p>Dripping taps, burst pipes, blocked sinks and toilets. Same-day call-outs when we can.</p></article>
-          <article class="card"><h3>Bathrooms</h3><p>Full bathroom and shower room fits, from first measure to the last tile.</p></article>
-          <article class="card"><h3>Radiators and heating</h3><p>New radiators, power flushing, smart thermostats and cold spots fixed.</p></article>
-          <article class="card"><h3>Landlords and agents</h3><p>Gas safety certificates, repairs between tenants and quick response for letting agents.</p></article>
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2>What we do</h2>
+        </div>
+        <div class="services">
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="4" width="18" height="24" rx="2"/><circle cx="16" cy="13" r="4"/><path d="M12 23h8"/></svg><h3>Boiler service &amp; repair</h3><p>Annual services, breakdowns and fault finding on most makes. Landlord gas safety certificates too.</p></article>
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v6M16 22v6M4 16h6M22 16h6"/><circle cx="16" cy="16" r="6"/></svg><h3>New boilers</h3><p>Combi swaps and system upgrades with a written quote and the manufacturer's warranty.</p></article>
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z"/></svg><h3>Leaks &amp; blockages</h3><p>Dripping taps, burst pipes, blocked sinks and toilets. Same-day call-outs when we can.</p></article>
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17h22v4a6 6 0 0 1-6 6H11a6 6 0 0 1-6-6z"/><path d="M9 17V8a3 3 0 0 1 6 0"/></svg><h3>Bathrooms</h3><p>Full bathroom and shower room fits, from first measure to the last tile.</p></article>
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8v18M11 8v18M16 8v18M21 8v18M26 8v18M4 26h24"/></svg><h3>Radiators &amp; heating</h3><p>New radiators, power flushing, smart thermostats and cold spots fixed.</p></article>
+          <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15l11-9 11 9v12H5z"/><path d="M13 27v-7h6v7"/></svg><h3>Landlords &amp; agents</h3><p>Gas safety certificates, repairs between tenants and a quick response for letting agents.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="work">
-      <div class="container">
-        <h2>Recent jobs</h2>
-        <p class="muted">On a real site, these would be your own before-and-after photos.</p>
-        <div class="grid">
-          <figure class="job"><div class="job-img a" aria-hidden="true"></div><figcaption><strong>Combi boiler swap, Gresford</strong>Old back boiler out, new combi in, one day.</figcaption></figure>
-          <figure class="job"><div class="job-img b" aria-hidden="true"></div><figcaption><strong>Bathroom refit, Rossett</strong>Walk-in shower, new suite and tiling.</figcaption></figure>
-          <figure class="job"><div class="job-img c" aria-hidden="true"></div><figcaption><strong>Burst pipe, Wrexham town</strong>Water off, pipe replaced and ceiling made safe.</figcaption></figure>
+    <section class="section paper" id="work">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <h2>Recent jobs</h2>
+          <p class="note">On a real site, these are your own before-and-after photos.</p>
+        </div>
+        <div class="jobs">
+          <figure><div class="ba"><span class="before">Before</span><span class="after">After</span></div><figcaption><strong>Combi boiler swap</strong><span>Gresford · one day</span>Old back boiler out, new combi in.</figcaption></figure>
+          <figure><div class="ba b2"><span class="before">Before</span><span class="after">After</span></div><figcaption><strong>Bathroom refit</strong><span>Rossett · eight days</span>Walk-in shower, new suite and tiling.</figcaption></figure>
+          <figure><div class="ba b3"><span class="before">Before</span><span class="after">After</span></div><figcaption><strong>Burst pipe</strong><span>Wrexham town · same day</span>Water off, pipe replaced, ceiling made safe.</figcaption></figure>
         </div>
       </div>
     </section>
 
     <section class="section" id="reviews">
-      <div class="container">
-        <h2>What customers say</h2>
-        <div class="grid">
-          <blockquote class="review"><p>"Turned up when he said he would, explained everything and left the place spotless."</p><cite>Example review, Gresford</cite></blockquote>
-          <blockquote class="review"><p>"Boiler went on a Sunday night. Fixed first thing Monday at a fair price."</p><cite>Example review, Wrexham</cite></blockquote>
-          <blockquote class="review"><p>"Our new bathroom looks brilliant. Would recommend to anyone."</p><cite>Example review, Mold</cite></blockquote>
+      <div class="wrap reviews">
+        <div class="score">
+          <span class="score-num">4.9</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>Example rating for this practice site</span>
         </div>
-        <p class="muted small">Sample reviews for this practice site. A real site shows real reviews and links to your Google reviews.</p>
+        <div class="review-list">
+          <blockquote><p>“Turned up when he said he would, explained everything and left the place spotless.”</p><cite>Example review, Gresford</cite></blockquote>
+          <blockquote><p>“Boiler went on a Sunday night. Fixed first thing Monday at a fair price.”</p><cite>Example review, Wrexham</cite></blockquote>
+          <blockquote><p>“Our new bathroom looks brilliant. Would recommend to anyone.”</p><cite>Example review, Mold</cite></blockquote>
+          <p class="note">Sample reviews for this practice site. A real site shows real reviews and links to your Google reviews.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section alt" id="areas">
-      <div class="container split">
+    <section class="section paper" id="areas">
+      <div class="wrap areas-grid">
         <div>
-          <h2>Areas we cover</h2>
+          <div class="sec-head">
+            <span class="sec-num">03</span>
+            <h2>Areas we cover</h2>
+          </div>
           <p>Based in Wrexham. We cover the town and villages within about 15 miles, including:</p>
           <ul class="area-list">
             <li>Wrexham</li><li>Gresford</li><li>Rossett</li><li>Marford</li><li>Rhosllanerchrugog</li><li>Ruabon</li><li>Chirk</li><li>Llangollen</li><li>Mold</li><li>Holt</li><li>Coedpoeth</li><li>Brymbo</li>
           </ul>
         </div>
-        <div class="card checks">
+        <div class="check-card">
           <h3>Check us out</h3>
           <ul>
             <li><strong>Gas Safe number:</strong> shown here on a real site, with a link to the Gas Safe Register</li>
@@ -98,27 +133,29 @@
       </div>
     </section>
 
-    <section class="section" id="quote">
-      <div class="container narrow">
-        <h2>Get a free quote</h2>
-        <p>The quickest way is to call. Or send us a message with:</p>
-        <ol class="quote-steps">
-          <li>What the job is</li>
-          <li>Your postcode</li>
-          <li>A photo or two, if you can</li>
+    <section class="quote" id="quote">
+      <div class="wrap quote-grid">
+        <div>
+          <h2>Get a free quote</h2>
+          <p>The quickest way is to call. Or send us a message with:</p>
+        </div>
+        <ol class="steps">
+          <li><b>1</b>What the job is</li>
+          <li><b>2</b>Your postcode</li>
+          <li><b>3</b>A photo or two, if you can</li>
         </ol>
-        <div class="button-row">
-          <a class="button" href="tel:+441632960456">Call 01632 960 456</a>
-          <a class="button ghost dark" href="mailto:hello@maesplumbing.example">Email us</a>
+        <div class="actions">
+          <a class="btn btn-copper" href="tel:+441632960456">Call 01632 960 456</a>
+          <a class="btn btn-light" href="mailto:hello@maesplumbing.example">Email us</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p><strong>Maes Plumbing &amp; Heating</strong> · Serving Wrexham and North East Wales</p>
-      <p class="small">This is a made-up business. Website by <a href="/">Aion Web Design</a>.</p>
+    <div class="wrap footer-inner">
+      <span><strong>Maes Plumbing &amp; Heating</strong> · Serving Wrexham and North East Wales</span>
+      <span>This is a made-up business. Website by <a href="/">Aion Web Design</a>.</span>
     </div>
   </footer>
 
