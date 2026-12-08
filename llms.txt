@@ -35,6 +35,7 @@ Aion Web Design is a web designer based in Wrexham, North Wales, run by Ben Bain
 
 - [Home](https://aionwebdesign.co.uk/): overview, what every website includes, why choose Aion, common questions
 - [Questions and answers](https://aionwebdesign.co.uk/faq): costs, timings, areas covered, Google Business Profile, Welsh pages, ownership
+- [Free Google Maps checklist](https://aionwebdesign.co.uk/google-maps-checklist): how local businesses get seen on Google Maps, step by step
 - [Services](https://aionwebdesign.co.uk/services): new websites, refreshes, updates and care, getting found locally
 - [Websites for trades and sole traders](https://aionwebdesign.co.uk/trades-websites): plumbers, electricians, builders and other trades
 - [Websites for taxi and private hire firms](https://aionwebdesign.co.uk/taxi-websites): tap-to-call, booking request forms, airport and school run pages, fares and drivers wanted pages
